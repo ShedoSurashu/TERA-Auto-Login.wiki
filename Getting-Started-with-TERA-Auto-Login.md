@@ -30,17 +30,17 @@ Wait for the login section to be available.
 
 ![](http://i.imgur.com/IBcnmJj.jpg)
 
-#### Step 2
+#### Step 3
 Open **teralogin.exe** and click **Yes** when asked.
 
 ![](http://i.imgur.com/UtXaQA3.jpg)
 
-#### Step 3
+#### Step 4
 It will then do its thing and log you in.
 
 ![](http://i.imgur.com/YeaUWPP.jpg)
 
-#### Step 4
+#### Step 5
 Aaand you're logged in.
 
 ![](http://i.imgur.com/K9PHG5c.jpg)
