@@ -44,3 +44,9 @@ It will then do its thing and log you in.
 Aaand you're logged in.
 
 ![](http://i.imgur.com/K9PHG5c.jpg)
+
+
+### TIP
+To make things easy for me, I made a shortcut for **teralogin.exe** called just **teralogin** and then I placed it on **C:\Windows\** folder. That way, I can just press **WinKey + R** and type **teralogin** whenever I need to log in.
+
+![](http://i.imgur.com/oZgEWlw.jpg)
